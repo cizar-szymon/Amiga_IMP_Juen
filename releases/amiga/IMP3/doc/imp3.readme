@@ -1,0 +1,414 @@
+Short:        Do ANY stuff on Amiga!
+Author:       juen@cdlabel.info (Pawel Nowak)
+Uploader:     juen cdlabel info (Pawel Nowak)
+Type:         mus/play
+Version:      3.461
+Replaces:     mus/play/imp3.lha
+Requires:     network connection (bsdsocket.library) or impbox device
+Architecture: m68k-amigaos
+
+ONE EXE FILE FOR ANY KICKSTART, ANY OS, ANY AMIGA... 
+Minimal requirements? - none except networking or impbox device
+
+- listen songs from internet - over 200 000 files! (mods 100k+!, sids, ahxs,
+  xms, dbm...)
+- browse disk (cloud storage) - download files, view, read, play
+  (whdload, c64 emu, zx emu) and many more by one click
+- upload own files to your private, public or shared folder on stash!
+  (with this program or ftp), browse other users published files
+- chat on global channels or create new one!
+- play online games and do the highscore!
+- chat with gpt bot
+- render ai gfx
+- browse web/pdf with impboy
+- rtg friendly, os friendly
+- and hundreds of more options:
+  https://eab.abime.net/showthread.php?t=102087&page=13
+  http://impbox.amiga.company
+  https://sordan.ie/product/1536/amiga-imp-box-lcd-wi-fi-internet-adapter-online-modules-player/
+- imp3.info icon by vfxgeek  
+  
+  remote pilot: http://imp.amiga.company
+
+[3.461, 08.03.2026]
+
+- NEW NETWORK GAME - CHESS, Button Games -> Chess -> Invite :)
+- NEW MUD/RPG A LIKE GAME! - type /join rpg
+- rpg game - change language! -> lang pl/en/de
+- imp3-handler - IMP3 DISK/STASH AS AMIGADOS VOLUME! check disk/imp3-handler
+- imp3 is now ready for impbox zorro adapter by spidi!
+- imp3 now use semaphore, so impbox can be used by many programs at once
+- many new social commands, type //help (yes, double /)
+- imp3 impbox handler!!!!!!!!!!!!
+- impbox updated - better watchdogs on every side!
+
+[3.460, 13.02.2026]
+
+- new impbox firmware!
+- when imp3 is started with IB - added button IMPBOX to main BUTTONS WINDOWS - click to get device info
+- color prefs window - changing color change window title to display index of new color
+- fixed bottom window size on AmigaOS4
+- added /server command - you can check where are you connected now, also used tunnel is displayed
+- when connection to tunnel is failed then normal connections are used
+- good fallback connections -> first try to main server with 2 WANs, then trying to 3 backup servers!
+- now all backup servers are virtually conected - that means when you write something for example on 3rd backup server, that will be displayed on all server! that works also with discord and irc gateways!
+- added "?" command, check in cli: imp3 ?
+
+[3.459, 27.11.2025]
+
+- resizable main player window
+- resiable main buttons window (more buttons!)
+- http://imp.amiga.company (pilot/rest api) - added volume control (25/50/75/100%)
+
+[3.458, 29.10.2025]
+
+- rescue mode - climp - command random (play random module) and command stop
+- rmd on disk list -> download options (now you can download txt/readme files instead opening file reader)
+
+[3.457, 27.10.2025]
+  
+- imp3 auto update also in rescue (climp) mode
+
+[3.455, 26.10.2025]
+
+- beta - kick 1.2+ support, special rescue mode (climp) - mostly usable with impbox, now you can download files from network on stock a500 :)        
+- additional run flag "r" - infinity reconnect (no requester)
+- additional run flag "1" - force climp mode
+
+[3.452, 20.04.2025]
+
+- extra tunnel for UK, use "imp3 k" (deprecated!!)
+- extra tunnel for NL, use "imp3 n"
+
+  
+[3.450, 19.04.2025]
+
+- extra backup server number 3 (that means we have servers in four locations)
+- extra tunnel for German users who have issues with TELEKOM, use "imp3 t" for tunneling!
+
+[3.449, 02.03.2025]
+
+- SHARE othello/checkers GAME (observer mode)
+- when network reconnected auto fetch games states
+
+[3.446, 28.02.2025]
+
+- CHECKERS online game is not beta now
+- new ONLINE GAME - OTHELLO (reversi) - beta
+- games moved to GAMES button in the buttons window
+- checkers/othello self invite fixed
+- more checkers/othello color settings
+- gemini google ai added (just ask "gemini:" something)
+- deepseek ai added (just ask "deepseek:" something)
+
+[3.445, 25.02.2025]
+
+- checkers color prefs in PREFS -> COLORS
+- aos4 autofetch ptreplay and ptplay library fix
+
+[3.444, 19.02.2025]
+
+- better checkers board
+- /ignore /unignore commands
+
+[3.440, 19.02.2025]
+
+- online game CHECKERS (beta)
+
+[3.439, 17.02.2025]
+
+- on some tcp/ip stacks, when the main server was not available, imp3 did not connect to backup servers
+
+[3.438, 14.02.2025]
+
+- imp3portal - more info DISK/IMP3-DEV/
+
+[3.437, 09.02.2025]
+
+- when needed files/libs/etc are installed, and somehow installed file will have 0 length (crash when saving for example) then now this file will be installed again (previously i was checki>
+[3.435, 07.02.2025]
+
+- new command //newsongs (check //help)
+- imp3 filesize 8kb less
+- fixed pattern counter (from 2 to 3 digits)
+- changed 2 sec screenshot to 3 sec
+- 5 sec faster reconnect after backend restart
+- ESC key now will close also this windows: fav, top, queue, two scopes
+
+[3.433, 23.01.2025]
+
+- uptime fixed (system info window)
+- changed some window titles (from default title)
+- fixed palette for 2bpl wb screens
+- added simple vote system
+- added //weather support command
+
+[3.432, 10.01.2025]
+
+- faster impbox start
+- chat timestamps, disable with /set no_timestamp yes
+- removed requester after lha and others depacks
+- l amiga + 0-9 = /imp (0-9) (importing /exp (0-9) -orted prefs)
+- (not) many bug fixes
+
+[3.431, 26.09.2024]
+
+- auto clock sync! (remember to use /timeshift command)
+- new variable /set no_sync_clock yes (disable auto clock sync)
+
+[3.430, 19.09.2024]
+
+- player window title show percent value of progress bar
+- fixed row click
+- /blacklist - command to blacklist or unblacklist played song
+- faster progress bar redraw
+- //ailist - suggest best for me songs (double /)
+- pausing queue option
+
+[3.429, 10.07.2024]
+
+- queue new commands (or click '?' inside queue window)
+  /queue shuffle - randomize queue
+  /queue top - add top 50 songs
+  /queue mytop - add yout 50 most listened and favorite songs 
+
+[3.428, 07.07.2024]
+
+- explore button moved to "more" menu
+- added queue window (open with "queue" button)
+- added command /set follow yes (now all shared by other users mods are queued!)
+
+[3.427, 24.06.2024]
+
+- faster impbox start
+- impbox update - new lcd gfx
+- bugfix blinking impboy
+
+[3.426, 12.06.2024]
+
+- fixed download progress bar
+- impbox recoverable, no more sending/receiving freeze of death :)
+- impboy - watch img, frames from video, read pdf, view random images, watch www snapshots on any amiga
+
+[3.425, 05.04.2024]
+
+- user list - mouse over highlight (020+)
+- chat list - mouse over highlight (020+)
+- now highlight has reversed colors
+- now rtg screens have 32 colors over 8...
+- 2x faster start from impbox
+- note scope max state separate color
+- note scope padding + defined gap color
+- fixed stash/ftp user permission
+
+[3.424, 19.03.2024]
+
+- "/scs" command (screenshot)
+- changing focus line position when mouse move over disk/stash window
+
+[3.423, 23.02.2024]
+
+- more items to set color (prefs->palette)
+- *.imp files now can be installed on hdd
+- /whois command
+- cdtv experimental panel control
+- bugfixes
+
+[3.421, 30.01.2024]
+
+- amithlon detection
+- blink bugfix (temporary disabled when changing palette)
+- chat window - shift + keyup/keydown move scroll back and forward
+- shift + tab - toggle and to front next imp window
+- info window - tab toggle subpages
+- info window - esc to close window, keyup/down move scroll
+
+[3.420, 17.01.2024]
+
+- disk/stash - left/right keys to switch page
+- disk/stash - space to simulate rmb clik
+- rmb menu - esc key close window
+- rmb menu - added keyboard shortcuts for items 1,2,3..
+- new command to change blinking color - /blink (number 0 - 7, 0 = off), blink works only at own 8bit screen
+
+[3.419, 09.01.2024]
+
+- new 20 hot keys, check /keys command
+- fixed bug in window opening
+- added command /general
+
+[3.417, 26.12.2023]
+
+- fav + disk/stash windows will stay open after restart
+- press backspace in disk/stash to go back
+
+[3.416, 08.12.2023]
+
+- song info - ai calculated duration, tempo and tags for mods (thx to sand!)
+- new command for impbox - imp3 ibcf
+- imp3 ib - now is waiting only 5 seconds to start (fw upgraded)
+
+[3.415, 07.09.2023]
+
+- new speed test fix
+- system stats: max free chip in one block
+
+[3.414, 01.09.2023]
+
+- some bugfixes (for example upload to subfolders)
+- export/import (imp3.prefs to the server) command 
+
+[3.413, 25.07.2023]
+
+- bugfix: info window last state
+- files searched from disk can be shared now
+- saving volume level to prefs
+- backlog behavior fixed
+- protection against running two imp3 at once
+
+[3.412, 07.07.2023]
+
+- impbox initialization little bugfix (disk is full error)
+- env: required by reqtools is auto assigned when not exist
+- libs/c/s/devs directories will be created if not exist and auto assigned
+
+from now, only the imp3 file is needed on an empty floppy to use it 
+with impbox or winuae emulated bsdsocket.library :)
+
+[3.411, 25.06.2023, QUAD EDITION]
+
+- lha one click extract to any location
+- bugfix - error cause the program to hang when trying to open 
+readme/new scope window on smaller screen than saved in the settings
+
+[3.410, 21.06.2023]
+
+- stash/disk one click ADF to df0: or df1:
+- stash/disk one click DMS to df0: or df1:
+
+[3.409, 20.06.2023]
+
+- stash/disk one click unzip to ram: (and protect +rwed)
+- stash - rmb context menu - delete directory
+- stash - list menu - make dir
+
+[3.408, 17.06.2023]
+
+- bug fix with more than 10 channels joined
+- autoplay in command line, use in shell: "imp3 @" (or "imp3 @ib" for impbox)
+- stash - delete option in RMB menu
+
+[3.407, 13.06.2023]
+
+- mod.#? files now be can played from disk/stash or when shared
+
+[3.406, 09.06.2023]
+
+- 9 disco scopes
+- new disco scope presets by Almighty
+- MC68000 ptplayer bug fixed
+
+[3.405, 15.04.2023]
+
+- extra scope window for modules
+
+[3.403, 10.03.2023]
+
+- if network lost and reconnect failed then show requester (retry/quit)
+
+[3.402, 07.03.2023]
+
+- explore button (68k) - random demo, game or random demos one by one!
+
+[3.401, 18.01.2023]
+
+- bugfix: amigaos4 detection (in joined line)
+- bugfix: quick tools 
+
+[3.400, 14.01.2023]
+
+- prefs -> color - at workbench screen all colors can be selected (not only first 8)
+- /timeshift (+/-hours) - update clock to your local time
+- info window title now have actual date and time
+- users list title now have counter with online numbers at this channel
+
+[3.396, 29.12.2022]
+
+- info window: big ">>>" button to switch pages
+- moved "save" button to player window
+- private screen now have 8 colors 
+- prefs -> colors - customize used colors (scope, text etc)
+- disk/stash now is showing focused line, use arrows to move it, enter = click
+- key ESC close disk/stash/readme window
+- F6 now always activate and move to front disk window
+- arrow up (last chat command) fixed when other window than chat is active
+
+[3.395, 12.12.2022]
+
+- dicord images to aga iff option - multiview
+- fixed screen mode (bug from 3.383)
+
+[3.394, 08.12.2022]
+
+- stash/disk - now u can share files like a songs (rmb)
+- test button renamed to more
+- more -> screenshot (with share for demand!)
+
+[3.393, 02.12.2022]
+
+- discord gateway - converting images to iff
+- mod player - progress bar is now clickable!
+
+[3.390, 17.11.2022]
+
+- streamod: added "mp3" type
+
+[3.389, 15.11.2022]
+
+- streamod: progress bar now show.. progress
+- streamod: progress bar is clickable! (seek)
+- streamod: more info in samples window
+
+[3.387, 13.11.2022]
+
+- streamod (mp3 by mod)
+
+[3.385, 07.11.2022]
+
+- impbox fix
+
+[3.383, 29.10.2022]
+
+- overscan support
+- impbox ready 
+
+[3.377, 19.04.2022]
+
+- openurl.library support, auto detecting links
+
+[3.376, 17.04.2022]
+- bugfix - when prefs was changed some extra windows was opened
+- bugfix - file reader y position
+
+[3.375, 15.04.2022]
+
+- users list - last position bug fix
+- file reader help button
+- file reader changing colors option
+- stash - size of private/share/public dir
+- amiga type stats in /stats
+
+[3.374, 13.04.2022]
+
+- file reader keyboard control (arrows and space)
+
+[3.373, 13.04.2022]
+
+- new window with file reader for .txt .readme .asc files
+- new command /changelog
+
+[3.372, 08.02.2022]
+
+- for random songs use /set max_size (size_in_bytes)
+- bugfix for MC68000
+- goshell.exe in quick tools

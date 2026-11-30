@@ -1,0 +1,15 @@
+IMP3 - Versionsgeschichte (Autor: Juen)
+=======================================
+
+Alle Aenderungen (englisch): doc/imp3.readme.
+
+
+3.461 (08.03.2026)
+------------------
+
+- Neues Netzwerkspiel: Schach (Button Games -> Chess -> Invite).
+- Neues MUD- / RPG-artiges Spiel (/join rpg), Sprache: lang pl/en/de.
+- imp3-handler: die IMP3-Platte / stash als AmigaDOS-Laufwerk.
+- Bereit fuer den impbox-Zorro-Adapter (spidi); impbox kann von vielen
+  Programmen gleichzeitig benutzt werden.
+- Neue Community-Befehle (//help).

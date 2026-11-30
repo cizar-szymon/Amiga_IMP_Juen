@@ -1,0 +1,15 @@
+IMP3 - historia wydan (autor: Juen)
+===================================
+
+Pelna historia zmian (po angielsku): doc/imp3.readme.
+
+
+3.461 (08.03.2026)
+------------------
+
+- Nowa gra sieciowa: szachy (Button Games -> Chess -> Invite).
+- Nowa gra w stylu MUD / RPG (/join rpg), jezyk: lang pl/en/de.
+- imp3-handler: dysk IMP3 / stash jako wolumin AmigaDOS.
+- Gotowy na adapter impbox Zorro (spidi); impbox moze byc uzywany przez
+  wiele programow naraz.
+- Nowe polecenia spolecznosciowe (//help).

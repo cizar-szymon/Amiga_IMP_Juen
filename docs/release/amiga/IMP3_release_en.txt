@@ -1,0 +1,15 @@
+IMP3 - release history (author: Juen)
+=====================================
+
+The full history of changes: doc/imp3.readme.
+
+
+3.461 (08.03.2026)
+------------------
+
+- New network game: chess (Button Games -> Chess -> Invite).
+- New MUD / RPG like game (/join rpg), language: lang pl/en/de.
+- imp3-handler: the IMP3 disk / stash as an AmigaDOS volume.
+- Ready for the impbox Zorro adapter (spidi); impbox can be used by many
+  programs at once.
+- New social commands (//help).

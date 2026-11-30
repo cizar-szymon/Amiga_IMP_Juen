@@ -1,0 +1,49 @@
+IMP3 @VERSION@ - "Do ANY stuff on Amiga!"
+===================================
+
+Autor: Juen (Pawel Nowak), juen@cdlabel.info
+Web: http://impbox.amiga.company   http://imp.amiga.company
+In WARP HUB mit Erlaubnis des Autors verteilt.
+
+
+WAS ES IST
+----------
+
+IMP3 ist ein Programm fuer jeden Amiga, jeden Kickstart und jedes System.
+Uebers Netz (bsdsocket.library) oder mit dem Geraet impbox:
+
+- spielt Musik aus dem Internet - ueber 200 000 Dateien (MOD, SID, AHX, XM,
+  DBM und mehr),
+- durchsucht die Cloud-Platte (stash): laden, ansehen, lesen, abspielen,
+  starten (WHDLoad, C64- und ZX-Emulatoren) mit einem Klick,
+- laedt eigene Dateien in einen privaten, oeffentlichen oder geteilten Ordner,
+- Chat-Kanaele, Netzwerkspiele mit Bestenliste (z. B. Schach),
+- ein GPT-Chatbot, KI-Bilder, Webseiten und PDF mit impboy,
+- RTG- und systemfreundlich.
+
+Die volle Beschreibung und die Aenderungen (englisch): doc/imp3.readme.
+
+
+VORAUSSETZUNGEN
+---------------
+
+- jeder Amiga mit 68000 oder neuer (der Rettungsmodus climp laeuft ab
+  Kickstart 1.2),
+- eine Netzwerkverbindung (TCP/IP-Stack mit bsdsocket.library) oder das
+  Geraet impbox.
+
+
+START
+-----
+
+Doppelklick auf das Symbol imp3. Fehlende Bibliotheken und Dateien holt IMP3
+selbst und legt daneben die Schubladen libs, c, s und devs an.
+
+Aus der Shell: imp3 ?  - die Liste der Optionen.
+
+
+UPDATES
+-------
+
+IMP3 aktualisiert sich selbst. WARP HUB zeigt eine neue Version, sobald sie in
+diesem Katalog ist.
